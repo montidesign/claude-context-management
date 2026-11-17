@@ -1,7 +1,7 @@
 {
   "name": "ctx",
   "displayName": "Context Handoff",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Short sessions without losing project history: /ctx:handoff saves state, session logs, and decisions to .context/, and a SessionStart hook reloads the state after /clear",
   "author": {
     "name": "montidesign",
@@ -9,5 +9,16 @@
   },
   "repository": "https://github.com/montidesign/claude-context-management",
   "license": "MIT",
-  "keywords": ["context", "handoff", "session-history", "decisions", "tokens"]
+  "keywords": ["context", "handoff", "session-history", "decisions", "tokens"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "contextPercent": {
+      "type": "number",
+      "title": "Handoff nudge at (% of auto-compact point)",
+      "description": "Show the handoff band once the conversation has used this share of the room before auto-compaction.",
+      "default": 80,
+      "min": 1,
+      "max": 100
+    }
+  }
 }
